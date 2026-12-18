@@ -1,0 +1,12 @@
+outward [0.94604864359330 +/- 6.18e-16] [1.0568365052199 +/- 3.68e-14]
+alternating [0.69726559584122 +/- 3.91e-15] [1.2450978602261 +/- 4.69e-14]
+ring 1 0.15522844704 relative difference 2.2e-16
+ring 2 0.15809295289 relative difference 3.3e-16
+ring 7 0.019730070767 relative difference 4.4e-16
+ring 15 0.00037968256336 relative difference 8.9e-16
+ring 31 1.2948655015e-07 relative difference 4.4e-16
+ring 64 8.900522132e-15 relative difference 2.2e-16
+periodized 513 96 9.11e-09
+periodized 1025 160 2.96e-09
+periodized 3889 256 3.25e-10
+periodized 8193 1024 2.23e-10
